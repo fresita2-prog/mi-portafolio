@@ -1,0 +1,14 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #aee9f6de;
+    color: #333;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+header {
+    background-color: #ff00fbc8;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
